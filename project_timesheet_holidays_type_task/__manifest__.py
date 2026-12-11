@@ -3,7 +3,7 @@
 
 {
     "name": "Timesheet Project and Task per Time Off Type",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1001",
     "license": "AGPL-3",
     "category": "Human Resources",
     "author": "Odoo Community Association (OCA), glueckkanja AG",
